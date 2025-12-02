@@ -1,0 +1,36 @@
+{
+    "recommendations": [
+        // Common
+        "ms-vscode-remote.vscode-remote-extensionpack",
+        "christian-kohler.path-intellisense",
+        "ms-azuretools.vscode-docker",
+        // Visual & Document
+        "vscode-icons-team.vscode-icons",
+        "gruntfuggly.todo-tree",
+        "janisdd.vscode-edit-csv",
+        // Code Checker
+        "streetsidesoftware.code-spell-checker",
+        "mosapride.zenkaku",
+        // Git
+        "mhutchie.git-graph",
+        "donjayamanne.githistory",
+        "eamodio.gitlens",
+        // Marodown
+        "yzhang.markdown-all-in-one",
+        "yzane.markdown-pdf",
+        "davidanson.vscode-markdownlint",
+        // Python
+        "njpwerner.autodocstring",
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        // C/C++
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-themes",
+        // JS & TS
+        "yoavbls.pretty-ts-errors",
+        "tomi.xasnippets",
+        // Other
+        "anthropic.claude-code",
+        "hediet.vscode-drawio",
+    ]
+}
