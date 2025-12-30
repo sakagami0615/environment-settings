@@ -1,6 +1,7 @@
 # ----------------------------------------
 # エディタ
 # ----------------------------------------
+brew install --cask visual-studio-code
 brew install --cask cursor
 brew install --cask sublime-text
 
@@ -32,11 +33,20 @@ brew install --cask chatgpt
 # 便利ツール
 # ----------------------------------------
 # VPNツール
-brew install --cask tailscale
+# NOTE: brewではなく、公式からインストールする (https://tailscale.com/kb/1016/install-mac)
+# brew install --cask tailscale
+
 # クリップツール
 brew install --cask clipy
+
+# マウスのスクロールを逆向きに変えるツール
+brew install --cask scroll-reverser
+
+# マウスの戻るボタンを有効化するツール
+brew install --cask sanesidebuttons
 
 # ----------------------------------------
 # その他ツール
 # ----------------------------------------
-brew install --cask thunderbird
+# NOTE: 使用予定ないため、コメントアウト
+# brew install --cask thunderbird

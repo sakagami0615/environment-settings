@@ -5,7 +5,7 @@
         "editor.selectionBackground": "#977654",        // 選択範囲の背景色
         "tab.activeForeground": "#ffffff",              // アクティブタブの文字色の変更
         "tab.inactiveForeground": "#ffffff",            // 非アクティブタブの文字色の変更
-        "terminal.selectionBackground": "#977654",      // 選択範囲の背景色(ターミナル)
+        "terminal.selectionBackground": "#977654"       // 選択範囲の背景色(ターミナル)
     },
 
     // ===== タブカスタマイズ =====
